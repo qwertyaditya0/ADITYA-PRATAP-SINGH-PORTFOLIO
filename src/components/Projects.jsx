@@ -39,7 +39,7 @@ const projects = [
   featured: false,
   tech: ["React", "Vite", "Tailwind CSS", "JavaScript"],
 },
-];
+];           
 
 export default function Projects() {
   return (
@@ -49,7 +49,7 @@ export default function Projects() {
     >
       <div className="max-w-7xl mx-auto">
 
-        {/* ================= HEADER ================= */}
+        {/* ================= HEADER ============== === */}
         <div className="text-center mb-16">
           <p className="text-cyan-400 text-sm font-semibold uppercase tracking-[0.25em] mb-3">
             What I've built

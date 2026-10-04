@@ -10,6 +10,8 @@ export default function Navbar() {
     { name: "About", link: "#about" },
     { name: "Skills", link: "#skills" },
     { name: "DSA", link: "#dsa" },
+
+    
     { name: "Achievements", link: "#achievements" },
     { name: "Projects", link: "#projects" },
     { name: "Contact", link: "#contact" },
