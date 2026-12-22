@@ -18,10 +18,9 @@ import {
   SiMysql,
   SiSpringboot,
   SiPostman,
-  SiVisualstudiocode,
 } from "react-icons/si";
 
-import { Sparkles, ArrowUpRight } from "lucide-react";
+import { Sparkles, Code2 } from "lucide-react";
 
 const skillCategories = [
   {
@@ -35,7 +34,6 @@ const skillCategories = [
       { name: "DSA with Java", icon: <FaCode className="text-cyan-400" />, status: "Practicing" },
     ],
   },
-
   {
     title: "Backend Development",
     subtitle: "Java Backend Ecosystem",
@@ -46,7 +44,6 @@ const skillCategories = [
       { name: "REST APIs", icon: <FaServer className="text-cyan-400" />, status: "Learning" },
     ],
   },
-
   {
     title: "Frontend Development",
     subtitle: "User Interface Development",
@@ -60,7 +57,6 @@ const skillCategories = [
       { name: "Tailwind CSS", icon: <SiTailwindcss className="text-sky-400" />, status: "Familiar" },
     ],
   },
-
   {
     title: "Database Management",
     subtitle: "Data Storage & Management",
@@ -71,7 +67,6 @@ const skillCategories = [
       { name: "MySQL", icon: <SiMysql className="text-sky-400" />, status: "Learning" },
     ],
   },
-
   {
     title: "Tools & Development",
     subtitle: "Development Workflow",
@@ -80,7 +75,7 @@ const skillCategories = [
     skills: [
       { name: "Git", icon: <FaGitAlt className="text-orange-500" />, status: "Familiar" },
       { name: "GitHub", icon: <FaGithub className="text-white" />, status: "Familiar" },
-      { name: "VS Code", icon: <SiVisualstudiocode className="text-blue-400" />, status: "Using" },
+      { name: "VS Code", icon: <Code2 className="text-blue-400" />, status: "Using" },
       { name: "Postman", icon: <SiPostman className="text-orange-400" />, status: "Exploring" },
     ],
   },
@@ -97,10 +92,8 @@ export default function Skills() {
       <div className="absolute bottom-10 -right-32 w-80 h-80 bg-purple-500/10 blur-[120px] rounded-full pointer-events-none" />
 
       <div className="max-w-7xl mx-auto relative z-10">
-
         {/* Header */}
         <div className="text-center mb-16">
-
           <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-cyan-400/20 bg-cyan-400/5 text-cyan-400 text-sm font-semibold mb-6">
             <Sparkles size={16} />
             My Technical Expertise
@@ -120,14 +113,11 @@ export default function Skills() {
             frontend technologies, backend engineering and database
             management.
           </p>
-
         </div>
 
         {/* Main Stack Highlight */}
         <div className="max-w-5xl mx-auto mb-12 p-6 sm:p-8 rounded-3xl border border-cyan-400/20 bg-gradient-to-br from-cyan-400/[0.08] via-slate-900/80 to-purple-500/[0.08]">
-
           <div className="flex flex-col sm:flex-row items-center gap-6">
-
             <div className="w-16 h-16 shrink-0 rounded-2xl bg-cyan-400/10 border border-cyan-400/20 flex items-center justify-center text-cyan-400 text-3xl">
               <FaJava />
             </div>
@@ -146,26 +136,24 @@ export default function Skills() {
                 React and MySQL.
               </p>
             </div>
-
           </div>
         </div>
 
         {/* Skill Categories */}
         <div className="grid md:grid-cols-2 gap-6">
-
           {skillCategories.map((category) => (
             <div
               key={category.title}
               className="group relative overflow-hidden p-7 sm:p-8 rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur-xl hover:border-cyan-400/30 hover:shadow-[0_0_35px_rgba(34,211,238,0.06)] transition-all duration-500"
             >
-
               {/* Card Glow */}
               <div className="absolute top-0 right-0 w-40 h-40 bg-cyan-400/5 blur-[70px] rounded-full pointer-events-none" />
 
               {/* Category Header */}
               <div className="relative flex items-center gap-4 mb-7">
-
-                <div className={`w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-2xl ${category.color}`}>
+                <div
+                  className={`w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-2xl ${category.color}`}
+                >
                   {category.icon}
                 </div>
 
@@ -178,18 +166,15 @@ export default function Skills() {
                     {category.subtitle}
                   </p>
                 </div>
-
               </div>
 
               {/* Skills Grid */}
               <div className="relative grid sm:grid-cols-2 gap-3">
-
                 {category.skills.map((skill) => (
                   <div
                     key={skill.name}
                     className="flex items-center gap-3 p-4 rounded-xl bg-slate-900/80 border border-white/5 hover:border-cyan-400/30 hover:bg-slate-800/80 transition-all duration-300"
                   >
-
                     <div className="text-2xl shrink-0 group-hover:scale-110 transition duration-300">
                       {skill.icon}
                     </div>
@@ -203,26 +188,20 @@ export default function Skills() {
                         {skill.status}
                       </p>
                     </div>
-
                   </div>
                 ))}
-
               </div>
-
             </div>
           ))}
-
         </div>
 
         {/* Bottom Highlight */}
         <div className="mt-16 text-center">
-
           <p className="text-gray-500 text-sm">
             Currently strengthening my skills in
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 mt-5">
-
             {["Core Java", "Spring Boot", "SQL", "DSA"].map((item) => (
               <span
                 key={item}
@@ -232,15 +211,12 @@ export default function Skills() {
                 {item}
               </span>
             ))}
-
           </div>
 
           <p className="text-gray-600 text-xs mt-8 tracking-[0.2em] uppercase">
             Learn · Build · Improve
           </p>
-
         </div>
-
       </div>
     </section>
   );
